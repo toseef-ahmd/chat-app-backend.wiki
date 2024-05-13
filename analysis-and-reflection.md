@@ -1,9 +1,9 @@
 # Important information for final deadline
 
-
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by final deadline** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
+:bangbang:&nbsp;&nbsp;**This chapter should be completed by final deadline** _(see course information at [Lovelace](http://lovelace.oulu.fi))_
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Chapter summary</strong>
@@ -39,6 +39,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 # Analysis and reflection
 
 ## Future Work
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -53,13 +54,20 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
-
-
-:pencil2: *Write here your text*
+:pencil2: _Write here your text_
 
 ---
 
+To improve our RESTful API and client application, several areas can be targeted for enhancement. Firstly, we could focus on optimizing the performance of our API by implementing caching mechanisms for frequently accessed data, reducing latency and improving overall responsiveness.
+
+Secondly, while we have developed a basic frontend site, there is still significant room for improvement and enhancement. One area of future work would be to refine and expand the user interface to provide a more intuitive and visually appealing experience for users. This could involve implementing modern design principles and incorporating interactive elements such as real-time updates and notifications. Additionally, incorporating responsive design strategies to ensure compatibility across multiple devices and screen sizes is also critical for catering to a broad customer base.
+
+Thirdly, using more complete authentication and authorization techniques, such as OAuth 2.0 or OpenID Connect, we will improve the security of our application and ensure that user data is protected.
+
+Finally, conducting usability testing can yield significant insights into areas for improvement and refinement. Iterative development cycles that incorporate user feedback can successfully prioritize features and address usability issues.
+
 ## Lessons learnt
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -74,17 +82,25 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
+:pencil2: _Write here your text_
 
-:pencil2: *Write here your text*
 ---
 
+Throughout the course, we acquired valuable insight into the complexities of web development and API design. One important takeaway was the value of extensive testing and validation at every stage of the development process. Functional testing enabled us to identify key problems and assure the accuracy of our implementation. We also realized how important proper documentation and communication within the development team are for facilitating cooperation and maintaining codebase consistency.
 
+If we were able to start the project after completing this course, there are several aspects we would approach differently to improve our development process and the quality of our deliverables:
+
+- Change the backend techstack to Python language and Django framework, because only 1 of our group members are familiar with NestJS framwork.
+- Do not let free time between deliveries, conduct weekly meeting between each member to keep track of the project's progress. That's to say, we can leverage agile methodologies such as Scrum to adopt an iterative development approach, allowing for continuous feedback, adaptation, and improvement throughout the project lifecycle.
+- Prioritize API design from the start, ensuring that the endpoints and data models are well-defined and meet the project's objectives. This would include undertaking extensive research and analysis to determine the most appropriate architectural patterns and design principles for our needs.
+- Working on front-end and back-end simultaneously, letting front-end work at the end of delivery makes it hard to complete.
 
 ## Comments about the project
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
+
+- <details>
+  <summary>
+  :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
+  </summary>
 
 <bloquote>
 Comment where you encountered the main difficulties while doing your project work. Discuss about the easiest/most difficult parts of the project. Provide convincing statements.
@@ -95,11 +111,16 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: _Write here your text_
 
 ---
 
+The main challenges encountered during the project were an uneven distribution of responsibility among team members and inadequate communication between team members. These problems caused delays and discrepancies in development progress. Furthermore, complicated features like authentication and data validation were difficult to understand and implement. However, by hard investigation and teamwork, we were able to overcome these challenges and provide a functional solution.
+
+The initial planning and design phase was the most straightforward portion of the project because it offered a clear road map for implementation and allowed us to establish the project scope and needs. However, the most difficult issue was guaranteeing the codebase's scalability and maintainability, especially while adding new features and updating current functions. To avoid technical debt and ensure long-term sustainability, architectural decisions and code organization needed to be carefully considered.
+
 ## Comments about the course
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -108,21 +129,24 @@ Comment where you encountered the main difficulties while doing your project wor
 <bloquote>
 Make sincere comments about the course. How this course could be improved? What should be changed? What should not be changed?
 
-
 </bloquote>
 
 </details>
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: _Write here your text_
+
 ---
 
+Overall, the course covered a wide range of web development principles and technology. However, there is potential for development in terms of giving more hands-on practical tasks and real-world examples to help students understand theoretical topics. Furthermore, adding more interactive sessions and peer-to-peer collaboration opportunities could improve the learning experience and promote a feeling of community among students. Overall, the course material and organization were well-organized; nevertheless, there is always opportunity for improvement depending on student comments and changing market trends.
+
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+
+|   **Task**    | **Student** | **Estimated time** |
+| :-----------: | :---------: | :----------------: |
+| Documentation |    Hung     |      5 hours       |
+|               |    Saim     |                    |
+|               |             |                    |
+|               |             |                    |
+|               |             |                    |
