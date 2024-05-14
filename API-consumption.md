@@ -158,6 +158,20 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
+Here are the screenshots of the final version of the client:
+
+- Register page
+  ![register](./uploads/register.jpg)
+- Login page
+  ![login](./uploads/login.jpg)
+- Home page after login successfully
+  ![alt text](./uploads/homepage.jpg)
+- Create a group chat
+  ![alt text](./uploads/create%20group0.jpg)
+  ![alt text](./uploads/create%20group.jpg)
+- Sending a text message
+  ![alt text](./uploads/send%20text.jpg)
+
 # Auxiliary Service
 
 ## Service description
@@ -181,6 +195,8 @@ You must provide a description of the service. You must clarify which are the go
 :pencil2: _Write your description here_
 
 ---
+
+I didn't use auxiliary services.
 
 ### Functional requirements
 
