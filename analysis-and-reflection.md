@@ -145,8 +145,7 @@ Also, the course material and organization are well-organized and the TAs are ve
 
 ## Resources allocation
 
-|                       **Task**                       | **Student** | **Estimated time** |
-| :--------------------------------------------------: | :---------: | :----------------: |
-|                    Documentation                     |    Hung     |      7 hours       |
-|               Code the front-end part                |    Saim     |      8 hours       |
-| Fix the api routes based on last delivery's feedback |   Toseef    |      3 hours       |
+|       **Task**        |     **Student**      | **Estimated time** |
+| :-------------------: | :------------------: | :----------------: |
+|     Documentation     |         Hung         |      3 hours       |
+| Revise the whole code | Hung + Saim + Toseef |      8 hours       |
