@@ -105,6 +105,8 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
+![Paper prototype](./uploads/paperprototype.jpg)
+
 ### Screen workflow
 
 <details>
