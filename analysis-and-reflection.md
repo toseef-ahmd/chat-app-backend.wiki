@@ -139,14 +139,14 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-Overall, the course covered a wide range of web development principles and technology. However, there is potential for development in terms of giving more hands-on practical tasks and real-world examples to help students understand theoretical topics. Furthermore, adding more interactive sessions and peer-to-peer collaboration opportunities could improve the learning experience and promote a feeling of community among students. Overall, the course material and organization were well-organized; nevertheless, there is always opportunity for improvement depending on student comments and changing market trends.
+Overall, the course covered a wide range of web development principles and technology. However, there is potential for development in terms of giving more hands-on practical tasks and real-world examples to help students understand theoretical topics.
+Furthermore, adding more interactive sessions and peer-to-peer collaboration opportunities in class could improve the learning experience and promote a feeling of community among students.
+Also, the course material and organization are well-organized and the TAs are very helpful with exercises.
 
 ## Resources allocation
 
-|   **Task**    | **Student** | **Estimated time** |
-| :-----------: | :---------: | :----------------: |
-| Documentation |    Hung     |      5 hours       |
-|               |    Saim     |                    |
-|               |             |                    |
-|               |             |                    |
-|               |             |                    |
+|                       **Task**                       | **Student** | **Estimated time** |
+| :--------------------------------------------------: | :---------: | :----------------: |
+|                    Documentation                     |    Hung     |      7 hours       |
+|               Code the front-end part                |    Saim     |      8 hours       |
+| Fix the api routes based on last delivery's feedback |   Toseef    |      3 hours       |
