@@ -136,6 +136,12 @@ In this section it is your responsibility that your API handles requests correct
 
 ---
 
+Functional testing has played an important role in enhancing the quality and reliability of our API. The main errors we have discovered thanks to the functional tests are:
+
+- Missing fields provided by the api.
+- Some fields of api are in the wrong format.
+- The api doesn't update the database but still returns code 201.
+
 ## Justification on Hypermedia Implementation
 
 <details>
