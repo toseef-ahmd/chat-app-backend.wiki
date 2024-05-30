@@ -58,13 +58,12 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
-To improve our RESTful API and client application, several areas can be targeted for enhancement. Firstly, we could focus on optimizing the performance of our API by implementing caching mechanisms for frequently accessed data, reducing latency and improving overall responsiveness.
+To improve our RESTful API and client application, several areas can be targeted for enhancement. <br>
 
-Secondly, while we have developed a basic frontend site, there is still significant room for improvement and enhancement. One area of future work would be to refine and expand the user interface to provide a more intuitive and visually appealing experience for users. This could involve implementing modern design principles and incorporating interactive elements such as real-time updates and notifications. Additionally, incorporating responsive design strategies to ensure compatibility across multiple devices and screen sizes is also critical for catering to a broad customer base.
-
-Thirdly, using more complete authentication and authorization techniques, such as OAuth 2.0 or OpenID Connect, we will improve the security of our application and ensure that user data is protected.
-
-Finally, conducting usability testing can yield significant insights into areas for improvement and refinement. Iterative development cycles that incorporate user feedback can successfully prioritize features and address usability issues.
+- Firstly, we could focus on optimizing the performance of our API by implementing caching mechanisms for frequently accessed data, reducing latency and improving overall responsiveness.<br>
+- Secondly, while we have developed a basic frontend site, there is still significant room for improvement and enhancement. One area of future work would be to refine and expand the user interface to provide a more intuitive and visually appealing experience for users. This could involve implementing modern design principles and incorporating interactive elements such as real-time updates and notifications. Additionally, incorporating responsive design strategies to ensure compatibility across multiple devices and screen sizes is also critical for catering to a broad customer base.
+- Thirdly, using more complete authentication and authorization techniques, such as OAuth 2.0 or OpenID Connect, we will improve the security of our application and ensure that user data is protected.
+- Finally, conducting usability testing can yield significant insights into areas for improvement and refinement. Iterative development cycles that incorporate user feedback can successfully prioritize features and address usability issues.
 
 ## Lessons learnt
 
@@ -115,9 +114,10 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-The main challenges encountered during the project were an uneven distribution of responsibility among team members and inadequate communication between team members. These problems caused delays and discrepancies in development progress. Furthermore, complicated features like authentication and data validation were difficult to understand and implement. However, by hard investigation and teamwork, we were able to overcome these challenges and provide a functional solution.
+The initial planning and design phase was the most straightforward portion of the project because it offered a clear road map for implementation and allowed us to establish the project scope and needs. This phase involved defining the project objectives, identifying the required features, and setting realistic milestones, which provided a solid foundation for the development process.
 
-The initial planning and design phase was the most straightforward portion of the project because it offered a clear road map for implementation and allowed us to establish the project scope and needs. However, the most difficult issue was guaranteeing the codebase's scalability and maintainability, especially while adding new features and updating current functions. To avoid technical debt and ensure long-term sustainability, architectural decisions and code organization needed to be carefully considered.
+As we progressed, we encountered several challenges. The main challenge encountered during the project was an uneven distribution of responsibility among team members and inadequate communication between team members. This problem caused delays and discrepancies in development progress. Furthermore, complicated features like authentication and data validation were difficult to understand and implement. However, by hard investigation and teamwork, we were able to overcome these challenges and provide a functional solution.
+Additionally, the tech stack was unfamiliar for most of the team members, only Toseef has experienced in programming using NestJS framework. But after all, we were able to complete the project at our best.
 
 ## Comments about the course
 
@@ -139,13 +139,14 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-Overall, the course covered a wide range of web development principles and technology. However, there is potential for development in terms of giving more hands-on practical tasks and real-world examples to help students understand theoretical topics.
-Furthermore, adding more interactive sessions and peer-to-peer collaboration opportunities in class could improve the learning experience and promote a feeling of community among students.
-Also, the course material and organization are well-organized and the TAs are very helpful with exercises.
+Overall, the course covered a wide range of web development principles and technology. Also, the course offers a hands-on project to apply what we learned from the courses.<br>
+Besides, there is potential for development in terms of giving more hands-on practical tasks and real-world examples to help students understand theoretical topics after each lecture.<br>
+Furthermore, adding more interactive sessions and peer-to-peer collaboration opportunities in class could improve the learning experience and promote a feeling of community among students.<br>
+Finally, the course material and organization are well-organized and the TAs are very helpful with exercises.
 
 ## Resources allocation
 
-|       **Task**        |     **Student**      | **Estimated time** |
-| :-------------------: | :------------------: | :----------------: |
-|     Documentation     |         Hung         |      3 hours       |
-| Revise the whole code | Hung + Saim + Toseef |      8 hours       |
+|       **Task**        |         **Student**          | **Estimated time** |
+| :-------------------: | :--------------------------: | :----------------: |
+|     Documentation     |             Hung             |      3 hours       |
+| Revise the whole code | Hung + Saim + Toseef + Mazen |      8 hours       |
