@@ -154,6 +154,8 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
+Our API doesn't use hypermedia.
+
 # RESTful API documentation
 
 ## API Documentation
@@ -192,9 +194,24 @@ For all resources you must cover:
 
 ---
 
+We ultilize Swagger module provided by Nest. This is how we install the package, you can read more here: https://docs.nestjs.com/openapi/introduction
+
+```bash
+npm install --save @nestjs/swagger
+```
+
+After running the backend code, you can access the API documentation via this link:
+
+```bash
+http://localhost:8080/docs/
+```
+
+Here is how it looks:
+<img src="uploads/swaggerdoc.png"></img>
+
 ## Resources allocation
 
-|              **Task**              |      **Student**      | **Estimated time** |
-| :--------------------------------: | :-------------------: | :----------------: |
-| Draw state diagram and documenting |         Hung          |      4 hours       |
-|       Swagger documentation        | Toseef + Hung +Ahktar |      10 hours      |
+|              **Task**              |          **Student**          | **Estimated time** |
+| :--------------------------------: | :---------------------------: | :----------------: |
+| Draw state diagram and documenting |             Hung              |      4 hours       |
+|       Swagger documentation        | Toseef + Hung +Ahktar + Mazen |      10 hours      |
