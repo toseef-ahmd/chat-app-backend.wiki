@@ -1,7 +1,7 @@
 | **Programmable Web Project** <br/> _Spring 2024_ |                |
 | :----------------------------------------------: | :------------- |
 |                 **Group Number**                 | CtrlShiftElite |
-|                **Project title**                 |                |
+|                **Project title**                 | Chat App       |
 |                  Author 1 name                   | Hung Trinh     |
 |                  Author 2 name                   | Mazen Hassaan  |
 |                  Author 3 name                   | Toseef Ahmed   |
