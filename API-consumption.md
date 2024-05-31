@@ -263,6 +263,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 :pencil2: _Add your diagrams here_
 
 Here is the screen workflow of our client UI:
+![Screen workflow](./uploads/Workflow.png)
 
 ---
 
