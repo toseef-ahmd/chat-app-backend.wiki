@@ -62,8 +62,6 @@ You must provide a description of the application. You must clarify which are th
 
 :pencil2: _Write here your application description_
 
----
-
 Overview: Our client application is a chat platform designed to facilitate seamless communication between users in real-time. facilitate real-time and asynchronous messaging. This API is essential for implementing features like one-to-one chats, group chats, and real-time notifications.
 
 The goals of the application:
@@ -79,6 +77,8 @@ The reasons why our application is user-attractive:
 - Feature-Rich: Supports group chats, private messages, and real-time updates for various communication needs.
 - Security: Strong authentication and data protection measures ensure user confidence in data security.
 - Flexibility: Suitable for both personal and professional communication with one-on-one and group interactions.
+
+---
 
 ### Functional requirements
 
@@ -97,6 +97,126 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 :pencil2: _Draw your diagram here including a discussion of use cases_
+
+Functional requirements:
+
+1. Login:
+
+- User can login to the app using their credentials (email and password).
+- API endpoint: `POST /auth/login`
+
+2. Signup:
+
+- New users can create an account.
+- API endpoint: `POST /auth/signup`
+
+3. View Users:
+
+- Description: Allows users to view the list of all users.
+- API endpoint: `GET /users`
+
+4. Add User (Admin Only):
+
+- Allows admin to add a new user.
+- API endpoint: `POST /users`
+
+5. Update User (Admin Only):
+
+- Allows an admin to update a user's information.
+- API endpoint: `PUT /users/:id`
+
+6. Delete User (Admin Only):
+
+- Allows an admin to delete a user.
+- API endpoint: `DELETE /users/:id`
+
+7. View Specific User:
+
+- Allows users to view the details of a specific user.
+- API endpoint: `GET /users/:id`
+
+8. View All Chat Rooms:
+
+- Allows users to view the list of all chat rooms.
+- API endpoint: `GET /chats`
+
+9. Create Chat Room:
+
+- Allow users to create new chat rooms.
+- API endpoint: `POST /chats`
+
+10. Update Chat Room:
+
+- Allows users to update the details of a chat room.
+- API endpoint: `PUT /chats/:id`
+
+11. Delete Chat Room:
+
+- Allows users to delete a chat room.
+- API endpoint: `DELETE /chats/:id`
+
+12. View Specific Chat Room:
+
+- Allows users to view the details of a specific chat room.
+- API endpoint: `GET /chats/:id`
+
+13. View Groups:
+
+- Description: Allows users to view the list of all groups.
+- API endpoint: `GET /groups`
+
+14. Create Group:
+
+- Allows users to create a new group.
+- API endpoint: `POST /groups`
+
+15. Update Group:
+
+- Allows users to update the details of a group.
+- API endpoint: `PUT /groups/:id`
+
+16. Delete Group:
+
+- Allows users to delete a group.
+- API endpoint: `DELETE /groups/:id`
+
+17. View Specific Group:
+
+- Allows users to view the details of a specific group.
+- API endpoint: `GET /groups/:id`
+
+18. View Messages:
+
+- Allows users to view the list of all messages.
+- API endpoint: `GET /messages`
+
+19. Send Message:
+
+- Allows users to send a new message.
+- API endpoint: `POST /messages`
+
+20. Send Message to Chat:
+
+- Allows users to send a new message to a chat.
+- API endpoint: `POST /chats/:id/message`
+
+21. Update Message:
+
+- Allows users to update the content of a message.
+- API endpoint: `PUT /messages/:id`
+
+22. Delete Message:
+
+- Allows users to delete a message.
+- API endpoint: `DELETE /messages/:id`
+
+23. View Specific Message:
+
+- Allows users to view the details of a specific message.
+- API endpoint: `GET /messages/:id`
+
+Use-case diagram:
+![Use-case diagram](./uploads/Chatapp%20use%20case.png)
 
 ---
 
@@ -119,9 +239,10 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 :pencil2: _Add your diagrams here_
 
----
-
+Here is the paper prototype of our client UI designed before implementing:
 ![Paper prototype](./uploads/paperprototype.jpg)
+
+---
 
 ### Screen workflow
 
@@ -140,6 +261,10 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: _Add your diagrams here_
+
+Here is the screen workflow of our client UI:
+
+---
 
 ## Client implementation
 
@@ -174,8 +299,6 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: _Implement your client and include a few screenshots of the final version of the client to show that meets the requirements_
 
----
-
 Here are the screenshots of the final version of the client:
 
 - Register page
@@ -189,6 +312,8 @@ Here are the screenshots of the final version of the client:
   ![alt text](./uploads/create%20group.jpg)
 - Sending a text message
   ![alt text](./uploads/send%20text.jpg)
+
+---
 
 # Auxiliary Service
 
@@ -212,9 +337,9 @@ You must provide a description of the service. You must clarify which are the go
 
 :pencil2: _Write your description here_
 
----
+We didn't use auxiliary services.
 
-I didn't use auxiliary services.
+---
 
 ### Functional requirements
 
