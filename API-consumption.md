@@ -64,6 +64,22 @@ You must provide a description of the application. You must clarify which are th
 
 ---
 
+Overview: Our client application is a chat platform designed to facilitate seamless communication between users in real-time. facilitate real-time and asynchronous messaging. This API is essential for implementing features like one-to-one chats, group chats, and real-time notifications.
+
+The goals of the application:
+
+- User-friendly communication: We aim to provide users an intuitive interface for seamless communication through private and group messaging.
+- Real-time interaction: Enable instant messaging and notifications, ensuring timely updates on chat activities.
+- Comprehensive contact management: Allow users to manage their contacts and chat groups efficiently.
+- Secure authentication: Incorporate robust authentication mechanisms to ensure user data and communication security.
+
+The reasons why our application is user-attractive:
+
+- Ease of Use: The application features a user-friendly interface, accessible to all users.
+- Feature-Rich: Supports group chats, private messages, and real-time updates for various communication needs.
+- Security: Strong authentication and data protection measures ensure user confidence in data security.
+- Flexibility: Suitable for both personal and professional communication with one-on-one and group interactions.
+
 ### Functional requirements
 
 <details>
