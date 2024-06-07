@@ -185,9 +185,6 @@ By implementing these well-defined link relations and ensuring each step in the 
  </em>
 
 ---
-
-Our API doesn't use hypermedia.
-
 # RESTful API documentation
 
 ## API Documentation
